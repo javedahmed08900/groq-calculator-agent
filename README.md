@@ -229,19 +229,7 @@ Tool input:
 AI Application Developer | AI Automation Engineer
 
 GitHub:
-https://github.com/YOUR_USERNAME
+https://github.com/javedahmed08900/groq-calculator-agentli
 
 LinkedIn:
-https://linkedin.com/in/YOUR_PROFILE
-
----
-
-# ⭐ Acknowledgement
-
-This project was built as part of my AI Agent learning journey to understand **Native Function Calling** before learning frameworks such as LangGraph, CrewAI, and AutoGen.
-
----
-
-# 📜 License
-
-This project is licensed under the MIT License.
+www.linkedin.com/in/javedai
